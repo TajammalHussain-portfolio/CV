@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tajammal Hussain - Premium UI/UX CV</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#00dbe3", // More vibrant cyan
+                        "primary-hover": "#00b5bc",
+                        "glass-border": "rgba(255, 255, 255, 0.2)",
+                        "glass-bg": "rgba(255, 255, 255, 0.05)",
+                        "glass-highlight": "rgba(255, 255, 255, 0.15)",
+                        "background-dark": "#050b14", 
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        "glass": "24px",
+                    },
+                    backdropBlur: {
+                        "glass": "40px",
+                    },
+                    boxShadow: {
+                        "glass-glow": "0 0 40px -10px rgba(0, 219, 227, 0.15)",
+                        "inner-light": "inset 0 1px 0 0 rgba(255, 255, 255, 0.3)",
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(40px);
+            -webkit-backdrop-filter: blur(40px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-top: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 
+                0 20px 40px -10px rgba(0, 0, 0, 0.4),
+                inset 0 0 20px rgba(255, 255, 255, 0.02);
+            border-radius: 24px;
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        .glass-panel:hover {
+            border-color: rgba(255, 255, 255, 0.3);
+            background: rgba(255, 255, 255, 0.06);
+            transform: translateY(-4px) scale(1.005);
+            box-shadow: 
+                0 30px 60px -12px rgba(0, 0, 0, 0.5),
+                inset 0 0 30px rgba(255, 255, 255, 0.05),
+                0 0 20px rgba(0, 219, 227, 0.1);
+        }
+        .glass-header {
+            background: rgba(5, 11, 20, 0.6);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(100px);
+            z-index: 0;
+            pointer-events: none;
+            will-change: transform;
+        }
+        .orb-1 {
+            width: 600px;
+            height: 600px;
+            background: #00dbe3;
+            top: -200px;
+            right: -150px;
+            opacity: 0.35;
+        }
+        .orb-2 {
+            width: 700px;
+            height: 700px;
+            background: #7b2cbf;
+            bottom: -200px;
+            left: -200px;
+            opacity: 0.3;
+        }
+        .orb-3 {
+            width: 400px;
+            height: 400px;
+            background: #3a0ca3;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            opacity: 0.25;
+        }
+        body {
+            background: #050b14;
+            min-height: 100vh;
+        }
+        .timeline-line {
+            background: linear-gradient(to bottom, transparent, #00dbe3, #00dbe3, transparent);
+        }
+        .role-card {
+            transition: all 0.3s ease;
+        }
+        .role-card:hover {
+             background: rgba(239, 68, 68, 0.05);
+             border-radius: 12px;
+        }
+        .role-card:hover h3 {
+             color: #ef4444;
+        }
+        .role-card:hover .marker-dot {
+             border-color: #ef4444;
+             background-color: rgba(239, 68, 68, 0.2);
+        }
+        .role-card:hover .marker-dot-inner {
+             background-color: #ef4444;
+        }
+    </style>
+</head>
+<body class="font-display text-white selection:bg-primary selection:text-white antialiased overflow-x-hidden">
+<div class="fixed inset-0 overflow-hidden pointer-events-none">
+<div class="orb orb-1"></div>
+<div class="orb orb-2"></div>
+<div class="orb orb-3"></div>
+</div>
+<div class="relative z-10 flex min-h-screen flex-col">
+<header class="glass-header sticky top-0 z-50 w-full px-6 py-4 md:px-12">
+<div class="mx-auto flex max-w-[1280px] flex-col items-center justify-between gap-4 md:flex-row">
+<div class="flex items-center gap-5">
+<div class="relative group">
+<div class="absolute -inset-0.5 rounded-full bg-gradient-to-r from-primary to-purple-600 opacity-75 blur transition duration-200 group-hover:opacity-100"></div>
+<img alt="Tajammal Hussain" class="relative size-14 rounded-full object-cover border-2 border-white/20 shadow-xl" src="https://i.ibb.co/VcPrPqx8/Pic-B.png"/>
+</div>
+<div class="flex flex-col gap-1 justify-center">
+<h1 class="text-xl font-bold leading-tight tracking-tight md:text-2xl text-white drop-shadow-md">Tajammal Hussain</h1>
+<p class="text-xs font-semibold uppercase tracking-widest text-primary">Senior UI/UX Designer</p>
+</div>
+</div>
+<div class="flex flex-wrap justify-center gap-3">
+<button class="group flex h-10 items-center justify-center gap-2 rounded-xl bg-white/5 px-4 text-sm font-semibold text-white transition-all hover:bg-white/10 hover:shadow-[0_0_20px_rgba(0,219,227,0.2)] ring-1 ring-white/10 hover:ring-primary/50">
+<span class="material-symbols-outlined text-[18px] text-primary transition-transform group-hover:scale-110">mail</span>
+<span>Contact</span>
+</button>
+<button class="group flex h-10 items-center justify-center gap-2 rounded-xl bg-white/5 px-4 text-sm font-semibold text-white transition-all hover:bg-green-500/20 hover:shadow-[0_0_20px_rgba(34,197,94,0.2)] ring-1 ring-white/10 hover:ring-green-500/50">
+<span class="material-symbols-outlined text-[18px] text-green-400 transition-transform group-hover:scale-110">chat</span>
+<span>WhatsApp</span>
+</button>
+<button class="group flex h-10 items-center justify-center gap-2 rounded-xl bg-white/5 px-4 text-sm font-semibold text-white transition-all hover:bg-white/10 hover:shadow-[0_0_20px_rgba(0,119,181,0.2)] ring-1 ring-white/10 hover:ring-[#0077b5]/50">
+<span class="material-symbols-outlined text-[18px] text-[#0077b5] transition-transform group-hover:scale-110">work</span>
+<span>LinkedIn</span>
+</button>
+<button class="group flex h-10 items-center justify-center gap-2 rounded-xl bg-white/5 px-4 text-sm font-semibold text-white transition-all hover:bg-white/10 hover:shadow-[0_0_20px_rgba(23,105,255,0.2)] ring-1 ring-white/10 hover:ring-[#1769ff]/50">
+<span class="material-symbols-outlined text-[18px] text-[#1769ff] transition-transform group-hover:scale-110">folder_open</span>
+<span>Portfolio</span>
+</button>
+</div>
+</div>
+</header>
+<main class="mx-auto w-full max-w-[1280px] flex-1 p-6 md:p-12">
+<div class="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:gap-8">
+<div class="flex flex-col gap-6 lg:col-span-5 h-full">
+<div class="glass-panel flex flex-col gap-5 p-6 md:p-8 h-fit">
+<div class="flex items-center gap-3 border-b border-white/10 pb-4">
+<span class="material-symbols-outlined text-primary text-[24px] drop-shadow-[0_0_8px_rgba(0,219,227,0.8)]">psychology</span>
+<h2 class="text-lg font-bold tracking-tight text-white">Core Skills</h2>
+</div>
+<div class="flex flex-col gap-4">
+<div class="group">
+<div class="mb-1 flex justify-between text-sm font-medium">
+<span class="text-gray-200">User Research &amp; Strategy</span>
+<span class="text-primary font-bold">95%</span>
+</div>
+<div class="h-2 w-full overflow-hidden rounded-full bg-white/5 ring-1 ring-white/5">
+<div class="h-full w-[95%] rounded-full bg-gradient-to-r from-primary to-purple-500 shadow-[0_0_15px_rgba(0,219,227,0.6)]"></div>
+</div>
+</div>
+<div class="group">
+<div class="mb-1 flex justify-between text-sm font-medium">
+<span class="text-gray-200">Wireframing &amp; Prototyping</span>
+<span class="text-primary font-bold">90%</span>
+</div>
+<div class="h-2 w-full overflow-hidden rounded-full bg-white/5 ring-1 ring-white/5">
+<div class="h-full w-[90%] rounded-full bg-gradient-to-r from-primary to-purple-500 shadow-[0_0_15px_rgba(0,219,227,0.6)]"></div>
+</div>
+</div>
+<div class="group">
+<div class="mb-1 flex justify-between text-sm font-medium">
+<span class="text-gray-200">Design Systems</span>
+<span class="text-primary font-bold">85%</span>
+</div>
+<div class="h-2 w-full overflow-hidden rounded-full bg-white/5 ring-1 ring-white/5">
+<div class="h-full w-[85%] rounded-full bg-gradient-to-r from-primary to-purple-500 shadow-[0_0_15px_rgba(0,219,227,0.6)]"></div>
+</div>
+</div>
+<div class="group">
+<div class="mb-1 flex justify-between text-sm font-medium">
+<span class="text-gray-200">Interaction Design</span>
+<span class="text-primary font-bold">88%</span>
+</div>
+<div class="h-2 w-full overflow-hidden rounded-full bg-white/5 ring-1 ring-white/5">
+<div class="h-full w-[88%] rounded-full bg-gradient-to-r from-primary to-purple-500 shadow-[0_0_15px_rgba(0,219,227,0.6)]"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="glass-panel flex flex-col gap-5 p-6 md:p-8 h-fit">
+<div class="flex items-center gap-3 border-b border-white/10 pb-4">
+<span class="material-symbols-outlined text-primary text-[24px] drop-shadow-[0_0_8px_rgba(0,219,227,0.8)]">construction</span>
+<h2 class="text-lg font-bold tracking-tight text-white">Tools &amp; Tech</h2>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<span class="flex items-center gap-2 rounded-xl bg-white/5 px-3 py-2 text-xs font-semibold text-gray-200 ring-1 ring-white/10 transition-colors hover:bg-primary/20 hover:text-white hover:ring-primary/40 hover:shadow-lg">
+<span class="material-symbols-outlined text-[16px] text-[#F24E1E]">design_services</span> Figma
+                            </span>
+<span class="flex items-center gap-2 rounded-xl bg-white/5 px-3 py-2 text-xs font-semibold text-gray-200 ring-1 ring-white/10 transition-colors hover:bg-primary/20 hover:text-white hover:ring-primary/40 hover:shadow-lg">
+<span class="material-symbols-outlined text-[16px] text-[#FF61F6]">devices</span> Adobe XD
+                            </span>
+<span class="flex items-center gap-2 rounded-xl bg-white/5 px-3 py-2 text-xs font-semibold text-gray-200 ring-1 ring-white/10 transition-colors hover:bg-primary/20 hover:text-white hover:ring-primary/40 hover:shadow-lg">
+<span class="material-symbols-outlined text-[16px] text-[#31A8FF]">image</span> Photoshop
+                            </span>
+<span class="flex items-center gap-2 rounded-xl bg-white/5 px-3 py-2 text-xs font-semibold text-gray-200 ring-1 ring-white/10 transition-colors hover:bg-primary/20 hover:text-white hover:ring-primary/40 hover:shadow-lg">
+<span class="material-symbols-outlined text-[16px] text-[#FF9A00]">draw</span> Illustrator
+                            </span>
+<span class="flex items-center gap-2 rounded-xl bg-white/5 px-3 py-2 text-xs font-semibold text-gray-200 ring-1 ring-white/10 transition-colors hover:bg-primary/20 hover:text-white hover:ring-primary/40 hover:shadow-lg">
+<span class="material-symbols-outlined text-[16px] text-[#FFD02F]">hub</span> Miro
+                            </span>
+<span class="flex items-center gap-2 rounded-xl bg-white/5 px-3 py-2 text-xs font-semibold text-gray-200 ring-1 ring-white/10 transition-colors hover:bg-primary/20 hover:text-white hover:ring-primary/40 hover:shadow-lg">
+<span class="material-symbols-outlined text-[16px] text-[#4353FF]">code_blocks</span> Webflow
+                            </span>
+<span class="flex items-center gap-2 rounded-xl bg-white/5 px-3 py-2 text-xs font-semibold text-gray-200 ring-1 ring-white/10 transition-colors hover:bg-primary/20 hover:text-white hover:ring-primary/40 hover:shadow-lg">
+<span class="material-symbols-outlined text-[16px] text-[#E34F26]">html</span> HTML/CSS
+                            </span>
+<span class="flex items-center gap-2 rounded-xl bg-white/5 px-3 py-2 text-xs font-semibold text-gray-200 ring-1 ring-white/10 transition-colors hover:bg-primary/20 hover:text-white hover:ring-primary/40 hover:shadow-lg">
+<span class="material-symbols-outlined text-[16px] text-[#9999FF]">smart_toy</span> AI Tools
+                            </span>
+</div>
+</div>
+<div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-1 mt-auto">
+<div class="glass-panel flex flex-col gap-3 p-5 h-fit">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">translate</span>
+<h3 class="text-sm font-bold uppercase tracking-wider text-gray-400">Languages</h3>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between text-sm">
+<span class="text-white">English</span>
+<span class="text-xs text-primary/80">Fluent</span>
+</div>
+<div class="flex items-center justify-between text-sm">
+<span class="text-white">Arabic</span>
+<span class="text-xs text-primary/80">Conversational</span>
+</div>
+<div class="flex items-center justify-between text-sm">
+<span class="text-white">Urdu</span>
+<span class="text-xs text-primary/80">Native</span>
+</div>
+</div>
+</div>
+<div class="glass-panel flex flex-col gap-3 p-5 relative overflow-hidden group h-fit">
+<div class="absolute -right-6 -top-6 size-24 rounded-full bg-primary/20 blur-xl transition-all group-hover:bg-primary/30"></div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">location_on</span>
+<h3 class="text-sm font-bold uppercase tracking-wider text-gray-400">Availability</h3>
+</div>
+<p class="text-sm leading-relaxed text-gray-200">
+                                Open for <span class="text-primary font-semibold">Remote</span> roles worldwide or Relocation to <span class="text-primary font-semibold">Qatar</span>.
+                            </p>
+<div class="mt-2 inline-flex items-center gap-2 rounded-full bg-green-500/10 px-3 py-1 text-xs font-medium text-green-400 border border-green-500/20 shadow-[0_0_10px_rgba(34,197,94,0.2)]">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
+</span>
+                                Available immediately
+                            </div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-6 lg:col-span-7 h-full">
+<div class="glass-panel relative flex flex-col gap-6 p-6 md:p-8 overflow-hidden h-fit">
+<div class="absolute -left-10 -top-10 h-40 w-40 rounded-full bg-primary/30 blur-[60px]"></div>
+<div class="relative z-10 flex flex-col justify-between gap-6 sm:flex-row sm:items-start h-full">
+<div class="flex flex-col gap-4">
+<div>
+<div class="flex items-center gap-2 text-primary font-bold uppercase tracking-widest text-xs mb-2">
+<span class="h-[1px] w-8 bg-primary shadow-[0_0_5px_rgba(0,219,227,0.8)]"></span>
+                                        About Me
+                                    </div>
+<h2 class="text-2xl font-bold text-white md:text-3xl drop-shadow-lg">Design that works.</h2>
+</div>
+<p class="max-w-full text-base leading-relaxed text-gray-300">
+                                    Innovative <span class="text-white font-medium">Senior UI/UX Designer</span> with 5+ years of experience crafting user-centric digital products. Specializing in high-fidelity prototyping, scalable design systems, and complex interaction design. I bridge the gap between aesthetic excellence and functional utility.
+                                </p>
+</div>
+</div>
+</div>
+<div class="glass-panel p-6 md:p-8 flex-1 flex flex-col">
+<div class="mb-6 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-[24px] drop-shadow-[0_0_8px_rgba(0,219,227,0.8)]">history_edu</span>
+<h2 class="text-xl font-bold text-white">Experience</h2>
+</div>
+<div class="relative flex flex-col gap-8 pl-2 flex-1">
+<div class="absolute left-[11px] top-2 h-[calc(100%-20px)] w-[2px] rounded-full bg-gradient-to-b from-primary via-white/10 to-transparent opacity-60 shadow-[0_0_8px_rgba(0,219,227,0.5)]"></div>
+<div class="relative flex gap-6 group">
+<div class="relative z-10 mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-2 border-primary bg-[#0f2324] shadow-[0_0_15px_rgba(0,219,227,0.8)]">
+<div class="h-2 w-2 rounded-full bg-primary"></div>
+</div>
+<div class="flex flex-1 flex-col gap-2">
+<div class="flex flex-col justify-between gap-1 sm:flex-row sm:items-center">
+<h3 class="text-lg font-bold text-white">Senior UX Designer (Full-Time)</h3>
+<span class="inline-flex items-center rounded-md bg-primary/10 px-2.5 py-1 text-xs font-semibold text-primary ring-1 ring-primary/20 shadow-[0_0_10px_rgba(0,219,227,0.1)]">2024 - 2025</span>
+</div>
+<p class="text-sm font-medium text-gray-400">Booking &amp; Scheduling Shopify App • Calendar-based SaaS</p>
+<ul class="mt-2 list-disc space-y-1 pl-4 text-sm text-gray-300 marker:text-primary">
+<li>Designed intuitive calendar flows improving appointment management efficiency.</li>
+<li>Implemented Shopify Polaris guidelines for seamless app integration.</li>
+<li>Mapped and optimized merchant and customer journey maps to boost retention.</li>
+</ul>
+</div>
+</div>
+<div class="relative flex gap-6 role-card p-2 -ml-2">
+<div class="marker-dot relative z-10 mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-2 border-white/20 bg-[#0f2324] transition-colors duration-300">
+<div class="marker-dot-inner h-2 w-2 rounded-full bg-white/40 transition-colors duration-300"></div>
+</div>
+<div class="flex flex-1 flex-col gap-2">
+<div class="flex flex-col justify-between gap-1 sm:flex-row sm:items-center">
+<h3 class="text-lg font-bold text-white transition-colors duration-300">UI/UX Designer (Remote)</h3>
+<span class="inline-flex items-center rounded-md bg-white/5 px-2.5 py-1 text-xs font-semibold text-gray-400 ring-1 ring-white/10">2023 - 2024</span>
+</div>
+<p class="text-sm font-medium text-gray-400">Fyatu.com</p>
+<ul class="mt-2 list-disc space-y-1 pl-4 text-sm text-gray-300 marker:text-gray-500">
+<li>Crafted responsive web and mobile interfaces for fintech solutions.</li>
+<li>Streamlined information architecture for improved navigational clarity.</li>
+<li>Collaborated remotely with cross-functional teams to deliver pixel-perfect designs.</li>
+</ul>
+</div>
+</div>
+<div class="relative flex gap-6 role-card p-2 -ml-2">
+<div class="marker-dot relative z-10 mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-2 border-white/20 bg-[#0f2324] transition-colors duration-300">
+<div class="marker-dot-inner h-2 w-2 rounded-full bg-white/40 transition-colors duration-300"></div>
+</div>
+<div class="flex flex-1 flex-col gap-2">
+<div class="flex flex-col justify-between gap-1 sm:flex-row sm:items-center">
+<h3 class="text-lg font-bold text-white transition-colors duration-300">Freelance UI/UX Designer</h3>
+<span class="inline-flex items-center rounded-md bg-white/5 px-2.5 py-1 text-xs font-semibold text-gray-400 ring-1 ring-white/10">2019 - 2022</span>
+</div>
+<p class="text-sm font-medium text-gray-400">Fiverr &amp; Upwork</p>
+<ul class="mt-2 list-disc space-y-1 pl-4 text-sm text-gray-300 marker:text-gray-500">
+<li>Delivered high-quality designs for international clients across fintech and e-commerce.</li>
+<li>Conducted user research to inform design decisions and validate concepts.</li>
+<li>Maintained 100% job success score with repeat clientele.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer class="mt-auto pt-8">
+<div class="mx-auto w-full max-w-[1280px] px-6 md:px-12 mb-8">
+<div class="glass-panel p-6 md:p-8 flex flex-col gap-6 relative overflow-hidden">
+<div class="absolute right-0 top-0 h-full w-full bg-gradient-to-t from-primary/5 to-transparent pointer-events-none"></div>
+<div class="flex items-center gap-3 z-10 border-b border-white/10 pb-4">
+<span class="material-symbols-outlined text-primary text-[24px] drop-shadow-[0_0_8px_rgba(0,219,227,0.8)]">school</span>
+<h2 class="text-xl font-bold text-white">Education</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 w-full z-10">
+<div class="flex flex-col items-start gap-2">
+<h3 class="text-lg font-bold text-white">BS Computer Science</h3>
+<p class="text-sm text-gray-400">User Interaction Design • University of Sargodha</p>
+<span class="inline-flex w-fit mt-1 items-center rounded-md bg-white/5 px-2.5 py-1 text-xs font-semibold text-primary ring-1 ring-white/10">2015 - 2019</span>
+</div>
+<div class="flex flex-col items-start gap-2">
+<h3 class="text-lg font-bold text-white">Google UX Design Certificate</h3>
+<p class="text-sm text-gray-400">Coursera Professional Certificate</p>
+<span class="inline-flex w-fit mt-1 items-center rounded-md bg-white/5 px-2.5 py-1 text-xs font-semibold text-gray-400 ring-1 ring-white/10">2020</span>
+</div>
+</div>
+</div>
+</div>
+<div class="border-t border-white/10 bg-[#050b14]/90 py-8 backdrop-blur-xl">
+<div class="mx-auto flex max-w-[1280px] flex-col justify-between gap-6 px-6 md:flex-row md:px-12 md:items-center">
+<div class="flex flex-col gap-4">
+<p class="text-xs text-gray-500">© 2026 Tajammal Hussain. All rights reserved.</p>
+</div>
+<div class="flex gap-6">
+<a aria-label="Dribbble" class="text-gray-400 hover:text-[#ea4c89] transition-colors hover:scale-110 transform" href="#">
+<span class="material-symbols-outlined text-[24px]">language</span>
+</a>
+<a aria-label="Behance" class="text-gray-400 hover:text-[#1769ff] transition-colors hover:scale-110 transform" href="#">
+<span class="material-symbols-outlined text-[24px]">palette</span>
+</a>
+<a aria-label="Instagram" class="text-gray-400 hover:text-[#E1306C] transition-colors hover:scale-110 transform" href="#">
+<span class="material-symbols-outlined text-[24px]">photo_camera</span>
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body></html>
